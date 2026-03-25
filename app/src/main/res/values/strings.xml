@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bhaskara</string>
+    <string name="viewBhaskara">Bhaskara</string>
+    <string name="viewA">A</string>
+    <string name="btnCalcular">Calcular</string>
+    <string name="btnLimpar">Limpar</string>
+</resources>
